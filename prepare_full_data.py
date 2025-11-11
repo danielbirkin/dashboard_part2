@@ -48,5 +48,5 @@ assert matched_rows > 0, "Не найдено ни одного соответс
 
 final_gdf = merged_gdf[['geometry','oktmo','name','date','category','avg_consumption']]
 print(final_gdf.iloc[-1])
-final_gdf.to_parquet('full_merged_data.parquet')
+final_gdf.to_parquet('full_merged_data.parquet',geometry_encoding='geoarrow')
 
